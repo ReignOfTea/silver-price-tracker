@@ -2083,5 +2083,10 @@
     "date": "2026-12-10",
     "price": 45.507999,
     "source": "gold-api"
+  },
+  {
+    "date": "2026-12-11",
+    "price": 43.558498,
+    "source": "gold-api"
   }
 ]
